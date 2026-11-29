@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="./styles/css_bootstrap/bootstrap.css">
+    <link rel="stylesheet" href="./styles/icons_bootstrap/font/bootstrap-icons.css">
+    <link rel="stylesheet" type="text/css" href="./styles/style.css">
+    <title>Portfolio Michaël YANG</title>
+</head>
+<body>
+
+<header>
+    <nav class="navbar navbar-expand-sm custom-navbar shadow px-4 mb-5">
+        <a class="navbar-brand justify-content-start" href="./index.html">
+            <img src="images/logo_sorbonne.jpg" id="logo">
+        </a>
+
+        <button class="navbar-toggler menuburger"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menuNavbar"
+                aria-controls="menuNavbar"
+                aria-expanded="false"
+                aria-label="Ouvrir le menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuNavbar">
+            
+            <ul class="navbar-nav fw-bold ms-auto">
+                <li class="nav-item mx-auto">
+                    <a class="nav-link text-white" href="#accueil">Accueil</a>
+                </li>
+
+                <li class="nav-item mx-auto">
+                    <a class="nav-link text-white" href="#projets">Projets</a>
+                </li>
+
+                <li class="nav-item mx-auto">
+                    <a class="nav-link text-white" href="#competences">Compétences</a>
+                </li>
+
+                <li class="nav-item mx-auto">
+                    <a class="nav-link text-white" href="#propos">À propos de moi</a>
+                </li>
+
+                <li class="nav-item mx-auto">
+                    <a class="nav-link text-white" href="#contact">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <section class="container-fluid w-75 my-5" id="accueil">
+        <div class="container-fluid bg-white p-3 rounded-4 shadow-lg">
+            
+            <img src="./images/pdp.jpg" id="avatar" class="border rounded-4 d-block mx-auto shadow-lg">
+
+            <h2 class="text-center fw-bold display-4 mt-3">                
+                Salut ! c'est Michaël YANG
+            </h2>
+
+            <h2 class="text-center">
+                Bienvenue sur mon <span class="fw-bold">Portfolio</span> <i class="bi bi-briefcase-fill"></i>
+            </h2>
+
+            
+            <div class="container-fluid">
+                <hr class="w-80 border border-3 mt-3">
+                <p class="rounded-1 justify-content-start">
+                    Pour résumer brièvement qui je suis un étudiant en Licence d'Informatique à Sorbonne Université qui s'intéresse au 
+                    monde du développement Web et Logiciel. Je suis actuellement en recherche de stage pour renforcer et appliquer mes 
+                    connaissances en la matière. N'hésitez pas à jeter un œil à mes différents projets ainsi qu'à moi et mon parcours !
+                </p>
+                <hr class="w-80 border border-3 mt-3">
+            </div>
+
+            <div class="container-fluid border border-5 bg-light">
+                <h4 class="text-center p-2">
+                    Pour télécharger mon <span class="fw-bold">CV</span>, cliquez sur le bouton ci-dessous :
+                </h4>
+                <p class="text-center">
+                    <a href="./fichiers/CV_Michael-YANG.pdf" class="btn btn-danger" target="_blank">
+                        Télécharger
+                    </a>
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="container-fluid w-100 my-5" id="projets">
+        <div class="container-fluid bg-white p-3 rounded-4 shadow-lg">
+
+            <h1 class="text-center fw-bold mb-4">Projets</h1>
+        
+            <div class="container-fluid fond border border-3 shadow">
+                <p>
+                    Voici un aperçu de mes différents projets auxquels j'ai pu mettre en œuvre au cours de ma vie. Cliquez sur un 
+                    projet pour voir en détail sur mon GitHub <i class="bi bi-github"></i>.
+                </p>
+
+                <hr class="w-80 border border-3 border-black mt-3">
+                
+                <h3 class="fw-bold mb-3 text-decoration-underline">Universitaires :</h3>
+
+                <div class="row">
+
+                    <article class="col-sm-3 cliquable" data-bs-toggle="modal" data-bs-target="#projet1">
+                        <div class="card project-card mb-3">
+                            <img src="./images/koch.png" class="card-img-top">
+
+                            <div class="card-body">
+                                <h5 class="text-decoration-underline">
+                                    Fractale : Courbe de Koch
+                                </h5>
+                                <p>
+                                    Atelier de Recherche Encadrée.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="modal fade" id="projet1">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+                                    <div class="modal-header">
+                                        <h5 class="modal-title fw-bold">Fractale : Courbe de Koch</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                    </div>
+
+                                    <div class="modal-body">
+                                        <p>
+                                            Projet réalisé dans le cadre d'un ARE en 2026. Il consistait à faire des recherches sur des Mathématiciens 
+                                            ayant travaillé sur les Fractales tout en découvrant cet objet mathématique. Il devait en résulter 
+                                            un mini-mémoire, ainsi qu'une présentation de nos travaux liés à la création d'un code générant 
+                                            la fractale de notre choix.
+                                        </p>
+                                        <p>
+                                            Pour plus de détail : 
+                                            <a href="https://github.com/YANGMichael6/UniversityProjects/tree/main/L1/Fractals/ARE-Project"
+                                            target="_blank">
+                                                voir mon GitHub <i class="bi bi-github"></i>
+                                            </a>
+                                        </p>
+                                    </div>
+
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                                            Fermer
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div> 
+                    </article>
+
+                    <article class="col-sm-3 cliquable" data-bs-toggle="modal" data-bs-target="#projet2">
+                        <div class="card project-card mb-3">
+                            <img src="./images/caesar_wheel.jpg" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="text-decoration-underline">
+                                    Code César
+                                </h5>
+                                <p>
+                                    Chiffrement et Déchiffrement de fichiers textes.
+                                </p>
+                        
+                            </div>
+                        </div>
+                        <div class="modal fade" id="projet2">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+                                    <div class="modal-header">
+                                        <h5 class="modal-title fw-bold">Chiffrement et Déchiffrement de fichiers textes</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                    </div>
+
+                                    <div class="modal-body">
+                                        <p>
+                                            Création de plusieurs fonctions Python permettant de chiffrer et de déchiffrer des fichiers textes 
+                                            basé sur le principe du code César (clé de décalage). Ce projet date de fin 2025 et nous initiait 
+                                            aux boucles et châine de caractères.
+                                        </p>
+                                        <p>
+                                            Pour plus de détail : 
+                                            <a href="https://github.com/YANGMichael6/UniversityProjects/tree/main/L1/Caesar-Cipher" 
+                                            target="_blank">
+                                                voir mon GitHub <i class="bi bi-github"></i>
+                                            </a>
+                                        </p>
+                                    </div>
+
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-secondary"
+                                                data-bs-dismiss="modal">
+                                            Fermer
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div> 
+                    </article>
+
+                    <article class="col-sm-3 cliquable" data-bs-toggle="modal" data-bs-target="#projet3">
+                        <div class="card project-card mb-3">
+                            <img src="./images/labyrinthe.png" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="text-decoration-underline">
+                                    Résolution de Labyrinthes
+                                </h5>
+                                <p>
+                                    Implémentation et Algorithme de résolution.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="modal fade" id="projet3">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+                                    <div class="modal-header">
+                                        <h5 class="modal-title fw-bold">Résolution de Labyrinthes</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                    </div>
+
+                                    <div class="modal-body">
+                                        <p>
+                                            Implémentation d'un Labyrinthe sur Python via un alias de type liste de listes de booléns, et 
+                                            différents Algorithmes de résolution tels que la "méthode de la main droite" et l'aléatoire 
+                                            (random walk). Cet activité date de 2025, avec la découverte des fonctions récursives et des Alias.
+                                        </p>
+                                        <p>
+                                            Pour plus de détail : 
+                                            <a href="https://github.com/YANGMichael6/UniversityProjects/tree/main/L1/Maze-Solving-Algorithms" 
+                                            target="_blank">
+                                                voir mon GitHub <i class="bi bi-github"></i>
+                                            </a>
+                                        </p>
+                                    </div>
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-secondary"
+                                                data-bs-dismiss="modal">
+                                            Fermer
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div> 
+                    </article>
+
+                    <article class="col-sm-3 cliquable" data-bs-toggle="modal" data-bs-target="#projet4">
+                        <div class="card project-card mb-3">
+                            <img src="./images/jeuxtttd.png" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="text-decoration-underline">
+                                    Jeu de Dames et Morpion
+                                </h5>
+                                <p>
+                                    Mini-Jeux avec interface graphique
+                                </p>
+                        
+                            </div>
+                        </div>
+                        <div class="modal fade" id="projet4">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+                                    <div class="modal-header">
+                                        <h5 class="modal-title fw-bold">Jeux de Dames et TicTacToe</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                    </div>
+
+                                    <div class="modal-body">
+                                        <p>
+                                            Implémentation du jeu de la Dames et du TicTacToe (Morpion) avec une interface graphique simple. 
+                                            Le jeu du Morpion possède une fonction qui permet de jouer des coups aléatoires face à un adversaire. 
+                                            Ce projet date de 2025.
+                                        </p>
+                                        <p>
+                                            Pour plus de détail : 
+                                            <a href="https://github.com/YANGMichael6/UniversityProjects/tree/main/L1/Mini-Games_TicTacToe_Checkers" 
+                                            target="_blank">
+                                                voir mon GitHub <i class="bi bi-github"></i>
+                                            </a>
+                                        </p>
+                                    </div>
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-secondary"
+                                                data-bs-dismiss="modal">
+                                            Fermer
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                
+                <div class="row">
+
+                    <article class="col-sm-3 cliquable" data-bs-toggle="modal" data-bs-target="#projet5">
+                        <div class="card project-card mb-3">
+                            <img src="./images/biblio.png" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="text-decoration-underline">
+                                    Gestionnaire de Bibliothèque
+                                </h5>
+                                <p>
+                                    Structure de données : table de hachage et listes chainées.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="modal fade" id="projet5">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+                                    <div class="modal-header">
+                                        <h5 class="modal-title fw-bold">Gestionnaire de Bibliothèque</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                    </div>
+
+                                    <div class="modal-body">
+                                        <p>
+                                            Création d'une librairie de fonctions en C permettant la gestion d'une bibliothèque implémentée via 
+                                            des listes chainées ainsi que d'une table de hachage. Ce projet date de 2026, et nous permettait de 
+                                            comparer les deux structures de données.
+                                        </p>
+                                        <p>
+                                            Pour plus de détail : 
+                                            <a href="https://github.com/YANGMichael6/UniversityProjects/tree/main/L2/Library-Management" 
+                                            target="_blank">
+                                                voir mon GitHub <i class="bi bi-github"></i>
+                                            </a>
+                                        </p>
+                                    </div>
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-secondary"
+                                                data-bs-dismiss="modal">
+                                            Fermer
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div> 
+                    </article>
+                </div>
+
+                <hr class="w-80 border border-3 border-black mt-4">
+
+                <h3 class="fw-bold mb-3 text-decoration-underline">Professionels :</h3>
+                <div class="row">
+
+                    <article class="col-sm-3 cliquable" data-bs-toggle="modal" data-bs-target="#projet6">
+                        <div class="card project-card mb-3">
+                            <img src="" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="text-decoration-underline">
+                                    A venir
+                                </h5>
+                                <p>
+                                    ...
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="modal fade" id="projet6">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+                                    <div class="modal-header">
+                                        <h5 class="modal-title fw-bold">Gestionnaire de Bibliothèque</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                    </div>
+
+                                    <div class="modal-body">
+                                        <p>
+                                            ...
+                                        </p>
+                                        <p>
+                                            Pour plus de détail : 
+                                            <a href="" 
+                                            target="_blank">
+                                                voir mon GitHub <i class="bi bi-github"></i>
+                                            </a>
+                                        </p>
+                                    </div>
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-secondary"
+                                                data-bs-dismiss="modal">
+                                            Fermer
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div> 
+                    </article>
+
+                </div>
+            </div>
+            
+        </div>
+
+    </section>
+
+
+    <section id="competences" class="container-fluid my-5">
+        <div class="container-fluid bg-white p-3 rounded-4 shadow-lg">
+
+            <h1 class="text-center mb-4 fw-bold">Compétences</h1>
+            
+            <div class="container-fluid fond border border-3 shadow">
+            <div class="row">
+
+                <div class="col-md-4">
+                    <h4 class="text-center">Langages</h4>
+                        <ul>
+                            <li>Python</li>
+                            <li>C</li>
+                            <li>Assembleur RISC-V</li>
+                            <li>Bash</li>
+                        </ul>
+                </div>
+
+                <div class="col-md-4">
+                    <h4 class="text-center">Développement Web</h4>
+                        <ul>
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>Bootstrap</li>
+                        </ul>
+                </div>
+
+                <div class="col-md-4">
+                    <h4 class="text-center">Système</h4>
+                        <ul>
+                            <li>Linux</li>
+                            <li>Architecture des ordinateurs</li>
+                        </ul>
+                </div>
+
+                <div class="col-md-4">
+                    <h4 class="text-center">Informatique fondamentale</h4>
+                        <ul>
+                            <li>Algorithmique</li>
+                            <li>Structure des données</li>
+                            <li>Gestion de la mémoire</li>
+                            <li>Analyse de complexité</li>
+                        </ul>
+                </div>
+
+                <div class="col-md-4">
+                    <h4 class="text-center">Outils de développement</h4>
+                        <ul>
+                            <li>Visual Studio Code</li>
+                            <li>GCC</li>
+                            <li>GitHub</li>
+                        </ul>
+                </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container-fluid my-5" id="propos">
+        <div class="container-fluid bg-white p-3 rounded-4 shadow-lg">
+            <h1 class="text-center fw-bold mb-4">À propos de moi</h1>
+        
+            <div class="container-fluid fond border border-3 shadow">
+
+                <h3 class="mb-3">Formations</h3>
+                <ul>
+                    <li>
+                        <h4 class="text-decoration-underline">Licence Informatique | Sorbonne Université Paris | 2025-2027</h4>
+                        <ul>
+                            <li>Licence 1 : portail Mathématiques-Informatique</li>
+                            <li class="mb-3">Licence 2 : Monodisciplinaire Informatique parcours DANT (Développement d’Applications et Nouvelles Technologies)</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <h4 class="text-decoration-underline">Baccalauréat Général | Cité scolaire HenriWallon Aubervilliers | 2022-2025</h4>
+                        <ul>
+                            <li class="mb-3">Spécialités Mathématiques, Physique-Chimie et Sciences Economiques et Sociales</li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <h3 class="mb-3">Centres d'intérêt</h3>
+                <ul>
+                    <li>Sciences et Technologies</li>
+                    <li>Jeux stratégiques</li>
+                    <li>Montage Vidéo et Photo</li>
+                    <li>Manga et Anime japonais</li>
+                </ul>
+
+                <p>
+                    En ce moment je recherche un Stage dans le cadre de ma deuxième année de Licence Informatique. Cela me procurerait 
+                    de l'expérience sur le terrain professionnel, ce qui m'intéresse grandement pour mon avenir. N'hésitez pas à <a href="#contact">me contacter</a> !  
+                </p>
+
+            </div>
+        </div>
+
+    </section>
+
+    <section id="contact" class="container-fluid w-75 my-5">
+        <div class="container-fluid bg-white p-3 rounded-4 shadow-lg mb-3">
+            <h1 class="text-center mb-4 fw-bold">Contact</h1>
+    
+            <form>
+                <label class="form-label fw-bold d-block">Civilité</label>
+
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="civilite" id="monsieur" value="Monsieur" checked>
+                        <label class="form-check-label" for="monsieur">Monsieur</label>
+                    </div>
+
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="civilite" id="madame" value="Madame">
+                        <label class="form-check-label" for="madame">Madame</label>
+                    </div>
+
+                    <div class="form-check form-check-inline mb-3">
+                        <input class="form-check-input" type="radio" name="civilite" id="autre" value="Autre">
+                        <label class="form-check-label" for="autre">autre</label>
+                    </div>
+                
+                <div class="row">
+                    <div class="col-sm-6 mb-3">
+                        <label for="nom" class="form-label fw-bold">Nom</label>
+                        <input type="text" class="form-control" id="nom" required pattern="[A-Za-zÀ-ÿ\s-]+" placeholder="Saisissez votre nom">
+                    </div>
+
+                    <div class="col-sm-6 mb-3">
+                        <label for="prenom" class="form-label fw-bold">Prénom</label>
+                        <input type="text" class="form-control" id="prenom" required pattern="[A-Za-zÀ-ÿ\s-]+" placeholder="Saisissez votre prénom">
+                    </div>
+                </div>
+
+                    <div class="mb-3">
+                        <label for="email" class="form-label fw-bold">Email</label>
+                        <input type="email" class="form-control" id="email" required placeholder="Saisissez votre adresse mail">
+                    </div>
+
+                    <div class="col-12 mb-3">
+                        <label for="objet" class="form-label fw-bold">Objet</label>
+                        <input type="text" class="form-control" id="objet" required placeholder="Saisissez l'objet de votre message">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="message" class="form-label fw-bold">Message</label>
+                        <textarea class="form-control" id="message" rows="5" required placeholder="Saisissez votre message"></textarea>
+                    </div>
+                
+                <button type="submit" class="btn btn-primary">Envoyer</button>
+
+            </form>
+        </div>
+        
+        <div class="container-fluid bg-white rounded-4 p-3">
+
+            <h3 class="fw-bold">Retrouvez-moi sur mes différents réseaux</h3>
+
+            <div class="container-fluid fond border border-3 shadow text-center">
+
+                <div class="row">
+
+                    <a href="https://github.com/YANGMichael6" class="col-md-4 text-decoration-none"><i class="bi bi-github"></i> GitHub</a>
+
+                    <a href="https://linkedin.com/in/michael-yang663" class="col-md-4 text-decoration-none"><i class="bi bi-linkedin"></i> LinkedIn</a>
+
+                    <a href="mailto:michael.yang663@gmail.com" class="col-md-4 text-decoration-none"><i class="bi bi-envelope-fill"></i> Email</a>
+                
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+</main>
+
+
+<footer class="bg-dark text-white py-4 mt-5 text-center">
+
+    <div class="container-fluid">
+
+        <div class="row">
+
+            <div class="col-md-4 mb-3">
+                <h5>Navigation</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#accueil" class="text-white">Accueil</a></li>
+                    <li><a href="#projets" class="text-white">Projets</a></li>
+                    <li><a href="#competences" class="text-white">Compétences</a></li>
+                    <li><a href="#propos" class="text-white">À propos</a></li>
+                    <li><a href="#contact" class="text-white">Contact</a></li>
+                </ul>
+            </div>
+
+
+            <div class="col-md-4 mb-3">
+                <h5>Contact</h5>
+
+                <p><i class="bi bi-envelope-fill"></i> Email : michael.yang663@gmail.com</p>
+                <p><i class="bi bi-github"></i> GitHub : github.com/YANGMichael6</p>
+                <p><i class="bi bi-linkedin"></i> LinkedIn : linkedin.com/in/michael-yang663</p>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <h5>Informations légales</h5>
+
+                <p>Site portfolio personnel.</p>
+                <p><a href="./mentions-legales.html" class="text-white" target="_blank">Mentions légales</a></p>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <p class="text-center">© 2026 Michaël YANG - Tous droits réservés.</p>
+
+    </div>
+
+</footer>
+
+
+
+<script src="./scripts/javascript_bootstrap/bootstrap.js"></script>
+<script src="./scripts/javascript.js"></script>
+</body>
+</html>
