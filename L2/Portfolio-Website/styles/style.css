@@ -1,63 +1,79 @@
+/* couleur du site dégradé bleu et changement de police */
 body {
     background: linear-gradient(135deg, #0088ff, #00245a);
     font-family: Arial, sans-serif;
 }
 
+/* animation de scroll plus doux */
 html {
     scroll-behavior:smooth;
 }
 
+/* titre couleur bleu */
 h1 {
     color: #0088ff;
 }
 
+/* ombre titre et sous-titre */
 h1, h2, h3 {
     text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
 }
 
+/* effet animation lien */
 a {
     display: inline-block;
     transition: transform 0.3s ease;
 }
 
+/* couleur de la navigation bleu foncé */
 .custom-navbar {
     background-color: rgb(13, 51, 107);
 }
 
+/* taille du logo */
 #logo {
     height: 70px;
     width: auto;
 }
 
+/* couleur sombre pour le menu burger */
 .menuburger {
     filter: invert(1);
 }
 
-#avatar {
+/* taille de l'avatar */
+.avatar {
+    min-width: 105px;
     width: 15%;
 }
 
+/* fond blanc conteneur */
 .fond {
     background-color:#f3f3f3;
     padding: 3%;
 }
 
+/* pointeur cliquable */
 .cliquable {
     cursor: pointer;
 }
 
+/* effet animation bouton */
 .btn {
     transition: all 0.3s ease;
 }
 
+/* animation survol bouton */
 .btn:hover {
     transform: translateY(-3px);
 }
 
+/* animation survol lien */
 a:hover {
     transform: translateY(-2px)
 }
 
+/* animation grossissement carte projet */
 .card:hover {
     transform: scale(1.03);
 }
