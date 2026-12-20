@@ -1,12 +1,17 @@
-/* couleur du site dégradé bleu et changement de police */
+/* fond de couleur du site dégradé bleu et changement de police */
 body {
     background: linear-gradient(135deg, #0088ff, #00245a);
+    background-attachment: fixed;
     font-family: Arial, sans-serif;
 }
 
 /* animation de scroll plus doux */
 html {
     scroll-behavior:smooth;
+}
+
+section {
+    scroll-margin-top: 100px;
 }
 
 /* titre couleur bleu */
@@ -32,7 +37,7 @@ a {
 
 /* taille du logo */
 #logo {
-    height: 70px;
+    max-height: 70px;
     width: auto;
 }
 
@@ -43,19 +48,23 @@ a {
 
 /* taille de l'avatar */
 .avatar {
-    min-width: 105px;
-    width: 15%;
+    max-height: 150px;
+    width: auto;
 }
 
 /* fond blanc conteneur */
 .fond {
     background-color:#f3f3f3;
-    padding: 3%;
 }
 
 /* pointeur cliquable */
 .cliquable {
     cursor: pointer;
+}
+
+.progress {
+    width: 85%;
+    height: 12px;
 }
 
 /* effet animation bouton */
@@ -70,10 +79,12 @@ a {
 
 /* animation survol lien */
 a:hover {
-    transform: translateY(-2px)
+    filter: drop-shadow(0px 2px 3px rgba(121, 121, 121, 0.4));
+    transform: translateY(-2px);
 }
 
 /* animation grossissement carte projet */
 .card:hover {
     transform: scale(1.03);
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.15);
 }
